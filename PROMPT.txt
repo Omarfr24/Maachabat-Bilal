@@ -1,0 +1,507 @@
+Project: Maachabat Bilal – Natural Products E-commerce Frontend
+
+1. Project Overview
+
+Build a complete, professional, responsive e-commerce frontend for a Moroccan natural products store.
+
+Temporary brand name: معشبة بلال (Maachabat Bilal)
+
+The brand name must be configurable and easy to replace later.
+
+Business type:
+
+- Natural food products.
+- Traditional natural food preparations.
+- Natural dietary supplements.
+- Herbal and plant-based products.
+
+Target market: Morocco.
+
+Primary language: Arabic.
+
+Currency: Moroccan Dirham (MAD).
+
+Layout direction: RTL (Right-to-Left).
+
+Payment method: Cash on Delivery (COD) only in this version.
+
+IMPORTANT: This is a frontend-only project intended to demonstrate the proposed solution to a potential client. Do not build a backend, database, authentication API, payment gateway, or real order processing system.
+
+All displayed data should use realistic mock data.
+
+---
+
+2. Technology Stack and Development Constraints
+
+Use the following technologies and principles:
+
+- JavaScript.
+- HTML5.
+- CSS3.
+- Next.js, preferably App Router.
+- React.
+- Bootstrap only if genuinely needed; prefer custom CSS for a distinctive design.
+- Lucide icons if an icon library is needed.
+
+Development requirements:
+
+1. Keep the architecture simple and maintainable.
+2. Avoid unnecessary dependencies.
+3. Do not install additional packages without checking whether they are necessary.
+4. Use reusable React components.
+5. Separate data, components, layouts, and pages logically.
+6. Use CSS variables for colors, typography, spacing, and design tokens.
+7. Implement Arabic typography and RTL correctly.
+8. Ensure responsive behavior on desktop, tablet, and mobile.
+9. Follow basic accessibility and semantic HTML practices.
+10. Use mock data stored locally in JavaScript files.
+11. Keep the project ready for future backend integration.
+12. Do not introduce TypeScript unless the existing project already uses it.
+
+Before implementation:
+
+- Inspect the existing project structure.
+- Read AGENTS.md if present.
+- Preserve the existing project conventions.
+- Do not overwrite unrelated files.
+- Implement the project within the existing architecture.
+
+---
+
+3. Design Direction
+
+Create a premium, modern, natural, and trustworthy visual identity.
+
+Color palette
+
+- Primary: Olive Green (#526B42).
+- Secondary: Deep Forest Green (#344B32).
+- Background: Warm Cream (#F8F5ED).
+- Surface: White (#FFFFFF).
+- Accent: Natural Beige (#DCCBA9).
+- Text: Dark Charcoal (#292D26).
+- Muted: Soft Gray (#85877F).
+
+Typography
+
+Use a modern Arabic font such as Tajawal or IBM Plex Sans Arabic.
+
+Typography should be clear, elegant, and comfortable to read.
+
+Visual style
+
+- Minimalist and premium.
+- Natural botanical elements.
+- Subtle rounded corners.
+- Soft shadows.
+- Generous whitespace.
+- High-quality product photography.
+- Consistent iconography.
+- Smooth but restrained hover effects.
+- Avoid excessive gradients and decorative elements.
+
+The result should look like a real commercial brand, not a generic e-commerce template.
+
+---
+
+4. Storefront Pages
+
+A. Homepage
+
+Create a complete homepage containing:
+
+1. Announcement bar:
+   
+   - Example: "منتجات طبيعية مختارة بعناية – التوصيل لجميع أنحاء المغرب".
+
+2. Header:
+   
+   - Brand logo / text logo.
+   - Main navigation.
+   - Search field.
+   - Account icon.
+   - Shopping cart icon with item counter.
+   - Responsive mobile navigation.
+
+3. Hero section:
+   
+   - Large natural product photography.
+   - Arabic headline introducing the store.
+   - Short supporting text.
+   - CTA: "اكتشف منتجاتنا".
+   - Secondary CTA: "تسوق الآن".
+
+4. Product categories:
+   
+   - منتجات غذائية طبيعية.
+   - خلطات طبيعية.
+   - فواكه مجففة.
+   - مكملات غذائية طبيعية.
+
+5. Featured products:
+   
+   - Product image.
+   - Product name.
+   - Short description.
+   - Price in MAD.
+   - Optional old price.
+   - Product rating (demonstration data only).
+   - Add-to-cart button.
+   - View details link.
+
+6. Promotional banner:
+   
+   - Highlight selected products or seasonal offers.
+
+7. Why choose us section:
+   
+   - اختيار المنتجات بعناية.
+   - معلومات واضحة عن المنتجات.
+   - سهولة الطلب.
+   - الدفع عند الاستلام.
+
+8. Best sellers section.
+
+9. Customer testimonials using clearly fictional demonstration content.
+
+10. Newsletter subscription UI (visual demonstration only).
+
+11. Footer:
+
+- Brand information.
+- Navigation links.
+- Customer service links.
+- Legal pages.
+- Social media icons.
+- Contact information placeholders.
+
+B. Product Listing Page
+
+Create a dedicated shop page with:
+
+- Product grid.
+- Category filters.
+- Search.
+- Sorting by price and popularity.
+- Product availability indicator.
+- Responsive product cards.
+- Pagination or load-more interaction.
+
+C. Product Details Page
+
+Each product page must contain:
+
+- Product image gallery.
+- Product title.
+- Price in MAD.
+- Product description.
+- Product ingredients.
+- Product weight or size.
+- Quantity selector.
+- Add-to-cart button.
+- Buy now button.
+- Product availability.
+- Related products.
+- Delivery and COD information.
+
+Example demonstration product:
+
+"خلطة التين المجفف مع زيت الزيتون"
+
+Include realistic product presentation without inventing medical benefits or therapeutic claims.
+
+Product information should be editable through mock data.
+
+D. Shopping Cart Page
+
+Implement a functional frontend shopping cart:
+
+- Added products.
+- Product quantities.
+- Remove product.
+- Update quantity.
+- Subtotal.
+- Delivery fee (mock value).
+- Total amount.
+- Continue shopping.
+- Proceed to checkout.
+
+Use React state or an appropriate lightweight state-management approach.
+
+Persist the demonstration cart locally if practical.
+
+E. Checkout Page
+
+The checkout process must NOT require account registration or login.
+
+Required customer fields:
+
+- الاسم الكامل.
+- رقم الهاتف.
+- المدينة.
+- العنوان بالتفصيل.
+- ملاحظات إضافية (optional).
+
+Order summary:
+
+- Products.
+- Quantities.
+- Subtotal.
+- Delivery fee.
+- Total.
+
+Payment method:
+
+- الدفع عند الاستلام (COD).
+
+Include:
+
+- Form validation.
+- Clear error messages in Arabic.
+- Order confirmation demonstration screen.
+- Generated demonstration order number.
+
+No real order should be submitted to a server.
+
+---
+
+5. Authentication Pages
+
+Create frontend-only authentication interfaces:
+
+- Login page.
+- Registration page.
+- Forgot password page.
+
+Arabic labels and RTL layout.
+
+These pages are intended for future customer accounts.
+
+Important:
+Guest checkout must remain available independently of authentication.
+
+Do not implement actual authentication.
+
+---
+
+6. Admin Dashboard
+
+Create a separate admin interface with a professional dashboard layout.
+
+Route example: /admin
+
+Dashboard overview
+
+Display demonstration statistics:
+
+- إجمالي الطلبات.
+- الطلبات الجديدة.
+- الطلبات قيد المعالجة.
+- الطلبات المكتملة.
+- إجمالي المبيعات (mock data).
+
+Include:
+
+- Recent orders table.
+- Sales overview chart using mock data.
+- Popular products.
+- Order status distribution.
+
+Product Management
+
+Create a functional frontend interface for:
+
+- Displaying products.
+- Adding products.
+- Editing products.
+- Deleting products.
+- Changing product availability.
+- Managing product categories.
+
+Product fields:
+
+- Product name.
+- Description.
+- Price.
+- Old price (optional).
+- Category.
+- Product images.
+- Weight / size.
+- Ingredients.
+- Stock quantity.
+- Publication status.
+
+Use local mock data and React state.
+
+Order Management
+
+Create an order management interface with:
+
+- Orders table.
+- Order number.
+- Customer name.
+- Phone number.
+- Order date.
+- Total.
+- Payment method.
+- Order status.
+
+Order statuses:
+
+- جديد.
+- قيد التأكيد.
+- قيد التجهيز.
+- تم الشحن.
+- مكتمل.
+- ملغي.
+
+Allow the administrator to:
+
+- View order details.
+- Update order status.
+- Search orders.
+- Filter by status.
+- Filter by date.
+
+All operations must be simulated locally.
+
+Admin Sidebar
+
+Include:
+
+- لوحة التحكم.
+- المنتجات.
+- الطلبات.
+- التصنيفات.
+- العملاء (demonstration only).
+- الإعدادات.
+
+Make the admin dashboard responsive.
+
+---
+
+7. Legal and Information Pages
+
+Create the following pages in Arabic:
+
+- سياسة الخصوصية.
+- الشروط والأحكام.
+- سياسة التوصيل.
+- سياسة الإرجاع والاستبدال.
+- من نحن.
+- اتصل بنا.
+
+Use editable placeholder content for business-specific details that the client must confirm.
+
+Do not invent legal commitments or delivery policies.
+
+---
+
+8. Functional Requirements
+
+Even though this is frontend-only, the following interactions must work:
+
+- Navigation between pages.
+- Search interface.
+- Category filtering.
+- Product sorting.
+- Add to cart.
+- Remove from cart.
+- Update quantities.
+- Cart counter.
+- Checkout form validation.
+- Guest checkout.
+- Mock order confirmation.
+- Admin product CRUD using local state.
+- Admin order filtering and status updates.
+- Login and registration form validation.
+- Responsive mobile navigation.
+
+Use realistic mock data and local state.
+
+Do not create fake server responses or claim that real orders, accounts, or payments are being processed.
+
+---
+
+9. Future Backend Readiness
+
+Structure the frontend so that future backend integration is straightforward.
+
+Keep a clear separation between:
+
+- UI components.
+- Mock data.
+- Product operations.
+- Cart operations.
+- Order operations.
+- Authentication interfaces.
+
+Use simple service modules or clearly defined functions where appropriate.
+
+Do not implement backend functionality now.
+
+The architecture should allow future integration of:
+
+- REST API.
+- Database.
+- Real authentication.
+- Real order management.
+- Additional payment methods.
+- Shipping provider integration.
+
+COD must be implemented as a configurable payment method, not hardcoded throughout the application.
+
+---
+
+10. Demo Quality Requirements
+
+This project will be presented directly to a potential client.
+
+Prioritize:
+
+1. Professional visual design.
+2. Consistent branding.
+3. Excellent Arabic RTL experience.
+4. Realistic product imagery.
+5. Smooth navigation.
+6. Functional shopping cart.
+7. Convincing checkout experience.
+8. Professional admin dashboard.
+9. Mobile responsiveness.
+10. Clean code and maintainability.
+
+Avoid empty pages, broken buttons, placeholder lorem ipsum, and inconsistent layouts.
+
+Every visible action should have a meaningful demonstration behavior.
+
+Use realistic Moroccan product names, MAD prices, and Arabic content.
+
+Do not use fake customer reviews or fabricated business certifications as real claims.
+
+---
+
+11. Final Verification
+
+After implementation:
+
+- Run the development server.
+- Check all routes.
+- Test navigation.
+- Test shopping cart interactions.
+- Test checkout validation.
+- Test admin product management.
+- Test admin order management.
+- Test responsive layouts.
+- Check RTL alignment.
+- Fix console errors and obvious UI issues.
+
+At the end, provide:
+
+1. Summary of implemented pages.
+2. List of created or modified files.
+3. Features that work in the frontend demo.
+4. Features requiring backend integration.
+5. Any known limitations.
+6. Instructions to run the project locally.
+
+The final result must be a complete, polished, client-ready frontend demonstration, not merely a static landing page.
